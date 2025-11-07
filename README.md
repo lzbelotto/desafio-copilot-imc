@@ -38,4 +38,4 @@ git clone https://github.com/seuusuario/desafio-copilot-imc.git
 cd desafio-copilot-imc
 
 # Execute o programa
-python main.py
+python calculo_imc.py
